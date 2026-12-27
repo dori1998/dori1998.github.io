@@ -1,0 +1,12 @@
+title: DORI 실험 노트
+description: AI 데이터 품질과 학습 원리를 논문과 손계산으로 검토한 개인 기술 포트폴리오
+lang: ko
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+plugins:
+  - jekyll-relative-links
+exclude: [README.md, Gemfile, Gemfile.lock]

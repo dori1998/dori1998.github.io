@@ -1,0 +1,26 @@
+---
+layout: default
+title: AI 기초 포트폴리오
+---
+<section class="lead">
+<div><div class="eyebrow"><i></i> AI FOUNDATIONS　/　01 – 04</div>
+<h1>AI가 새를 보고<br>맞힌 걸까, 배경을<br>외운 걸까?</h1>
+<p>정확도가 97.3%라고 한다. 근데 똑같은 새를 물가에서 숲으로 옮겨 놓으면, 그때도 맞힐까? AI 데이터를 검토하면서 궁금했던 것들을 하나씩 풀어봤다.</p>
+<a class="cta" href="{{ '/notes/01-accuracy.html' | relative_url }}">첫 글 읽기　↗</a></div>
+<a class="art" href="{{ '/notes/01-accuracy.html' | relative_url }}"><img src="{{ '/assets/waterbirds.svg' | relative_url }}" alt="똑같은 새를 물과 숲에 배치한 설명용 그림"></a>
+</section>
+<section class="library" id="notes"><div class="between"><h2>AI 기초 연재 <sup>04</sup></h2> <span class="topic">데이터 품질과 모델 학습</span></div>
+{% assign notes = site.pages | where: "layout", "note" | sort: "order" %}
+{% for n in notes %}
+<a href="{{ n.url | relative_url }}" class="row"><span class="no">노트 {{ n.order }}</span><div><strong>{{ n.title }}</strong><span class="desc">{{ n.description }}</span><span class="proof">{{ n.evidence }}</span></div><span class="jump">↗</span></a>
+{% endfor %}
+</section>
+
+<section class="about" id="about">
+<div class="eyebrow"><i></i> ABOUT THE NOTES</div>
+<div><h2>어디까지 알아야 제대로 질문할 수 있을까?</h2>
+<p>AI 데이터 사업을 하다 보니 ‘데이터 품질이 좋다’는 말을 어디까지 확인해야 할지 궁금해졌다. 사진에 정답을 잘 붙였는지 살피다가, 그 사진을 본 모델이 대체 뭘 배웠는지까지 묻게 됐다.</p>
+<p>나는 설명을 듣고 고개를 끄덕였다가도 그림에서 화살표 하나를 짚고 ‘그럼 이 안에서는 뭐가 어떻게 움직이는데?’ 하고 다시 묻는 편이다. 특히 잠재 공간이 그랬다. 그래서 여기서는 내가 막힌 지점에서부터 숫자를 하나씩 넣어 본다.</p>
+<p>논문에서 가져온 수치에는 원문을 달았다. 직접 만든 계산 예시와 검토 문구는 내 이해를 위한 가정과 제안이다. 소속 기관의 공식 입장이나 사업 기준과는 구분해서 읽어 주셨으면 한다.</p>
+<a href="#notes">글 목록으로 돌아가기 ↑</a></div>
+</section>

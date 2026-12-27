@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{ page.title | escape }} · {{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body>
+<header><div class="nav wrap"><a class="brand" href="{{ '/index.html' | relative_url }}"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#124c43"/><path d="M9 23V9H16A7 7 0 0 1 16 23Z" fill="#fff7e6"/><circle cx="16" cy="16" r="4" fill="#f1784b"/></svg>DORI<span>실험 노트</span></a><nav><a href="{{ '/index.html' | relative_url }}#notes">글 목록</a><a href="{{ '/index.html' | relative_url }}#about">노트 소개</a></nav></div><div id="readbar"></div></header>
+<main class="wrap" id="view">{{ content }}</main>
+<footer class="wrap"><b>DORI</b><span>AI 데이터 품질을 공부하며 남긴 개인 기록</span><a href="{{ '/index.html' | relative_url }}">목록으로 ↑</a></footer>
+<script src="{{ '/assets/labs.js' | relative_url }}"></script><script src="{{ '/assets/site.js' | relative_url }}"></script>
+</body></html>
